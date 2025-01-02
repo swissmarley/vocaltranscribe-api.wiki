@@ -1,5 +1,12 @@
-Welcome to the VocalTranscribe Wiki! 
+## Introduction
 
-This documentation provides detailed information on setting up, using, and contributing to the VocalTranscribe project. 
+Welcome to the VocalTranscribe project! VocalTranscribe is a powerful Speech Recognition API service that allows users to transcribe audio files into text in various languages. This service is built using Python, Flask, SQLite, and the SpeechRecognition library. It offers secure API access through HTTPS and supports different subscription plans to cater to various needs.
 
-Here, you will find guides, API references, and support for different programming languages.
+## Features
+
+- User Registration and Authentication
+- API Key Generation
+- Audio File Transcription
+- Support for Multiple Languages
+- Secure Communication with SSL
+- Subscription Plans with Usage Limits
