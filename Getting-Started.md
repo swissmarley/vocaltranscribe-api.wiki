@@ -2,8 +2,8 @@
 
 ## Installation
 1. Clone the Repository:
-git clone https://github.com/swissmarley/vocaltranscribe.git
-cd vocaltranscribe
+git clone https://github.com/swissmarley/vocaltranscribe-api.git
+cd vocaltranscribe-api
 2. Install Dependencies:
 pip install -r requirements.txt
 3. Setup SSL Certificates: Ensure you have cert.pem and key.pem in your project root.
